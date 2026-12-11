@@ -1,0 +1,48 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f5f9;
+}
+
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+main {
+    background-color: white;
+    margin: 40px auto;
+    padding: 30px;
+    width: 80%;
+    border-radius: 10px;
+}
+
+h2 {
+    color: navy;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.blue-text {
+    color: blue;
+}
+
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
